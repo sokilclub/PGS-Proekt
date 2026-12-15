@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="uk" data-theme="dark-emerald">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -165,6 +165,11 @@ h3{font-family:var(--fb);font-size:20px;font-weight:500;line-height:1.35;color:v
 .tw2{display:flex;align-items:center;gap:12px}
 .ta{width:40px;height:40px;border-radius:50%;background:var(--accent-tint);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:13px;color:var(--accent-deep)}
 .tn{font-weight:500;font-size:16px;color:var(--ink)}.tsub{font-size:13px;color:var(--muted)}
+.g-rev-wrap{text-align:center;margin-top:40px}
+.g-rev{display:inline-flex;align-items:center;gap:12px;padding:15px 32px;border-radius:var(--rp);background:var(--surface);border:1px solid var(--border);color:var(--ink);font-family:var(--fb);font-weight:500;font-size:16px;text-decoration:none;transition:all .3s cubic-bezier(.16,1,.3,1)}
+.g-rev:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 26px rgba(0,0,0,.22)}
+.g-rev .gstar{color:var(--gold);font-size:17px;letter-spacing:1px}
+.g-rev .garr{color:var(--muted)}
 
 /* ═══ EXPERT ═══ */
 .sec-e{padding:var(--gap) 0;background:var(--surface)}
@@ -378,6 +383,31 @@ footer{padding:24px 0;background:var(--darker);text-align:center;font-size:13px;
   .qq{font-size:20px!important}
 }
 </style>
+<style id="darkthemes">
+html[data-theme="dark-emerald"]{--bg:#0E1A14;--bg-alt:#122017;--surface:#17271D;--ink:#F4F1E8;--text-2:#D6D2C6;--muted:#9BA69A;--muted-2:#6E796D;--accent:#3E9B72;--accent-dark:#348A63;--accent-deep:#276B4C;--accent-tint:#1E3528;--gold:#C9A24B;--gold-dark:#B0892F;--gold-tint:#2C2A1B;--sage:#C9A24B;--sage-tint:#2C2A1B;--border:rgba(255,255,255,.12);--dark:#0A140F;--darker:#060D09}
+html[data-theme="dark-forest"]{--bg:#0B1D18;--bg-alt:#0F241D;--surface:#152C24;--ink:#F1F2EC;--text-2:#CFD6CC;--muted:#95A197;--muted-2:#697469;--accent:#2E8B6B;--accent-dark:#26775B;--accent-deep:#1B5A43;--accent-tint:#163A2E;--gold:#CBA85F;--gold-dark:#AE8C43;--gold-tint:#2A2A1C;--sage:#CBA85F;--sage-tint:#2A2A1C;--border:rgba(255,255,255,.12);--dark:#07140F;--darker:#040D09}
+html[data-theme^="dark"] body{background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27680%27%20height%3D%27680%27%3E%3Cfilter%20id%3D%27s%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%270.008%200.015%27%20numOctaves%3D%275%27%20seed%3D%279%27%20stitchTiles%3D%27stitch%27/%3E%3CfeColorMatrix%20type%3D%27saturate%27%20values%3D%270%27/%3E%3CfeComponentTransfer%3E%3CfeFuncA%20type%3D%27linear%27%20slope%3D%270.16%27/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20filter%3D%27url%28%23s%29%27/%3E%3C/svg%3E");background-size:680px 680px;background-attachment:fixed}
+html[data-theme^="dark"] .sec-rec,html[data-theme^="dark"] .sec-res{background:color-mix(in srgb,var(--bg-alt) 80%,transparent)}
+html[data-theme^="dark"] .sec-met,html[data-theme^="dark"] .sec-e{background:color-mix(in srgb,var(--surface) 82%,transparent)}
+html[data-theme^="dark"] .sec-t,html[data-theme^="dark"] .sec-f{background:color-mix(in srgb,var(--bg) 78%,transparent)}
+html[data-theme^="dark"] .sec-cta{background:color-mix(in srgb,var(--dark) 88%,transparent)}
+html[data-theme^="dark"] footer{background:color-mix(in srgb,var(--darker) 90%,transparent)}
+html[data-theme^="dark"] .aurora{opacity:.35}
+html[data-theme^="dark"] .ao{opacity:.1!important}
+html[data-theme^="dark"] .ic-a{background:var(--accent-tint)}
+html[data-theme^="dark"] .eb{background:rgba(201,162,75,.16);color:var(--gold)}
+html[data-theme^="dark"] .hero-badge{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);color:var(--ink)}
+html[data-theme^="dark"] .hero-boost{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1)}
+html[data-theme^="dark"] .tc{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1)}
+html[data-theme^="dark"] .fin-box{background:linear-gradient(135deg,color-mix(in srgb,var(--surface) 90%,#000),color-mix(in srgb,var(--bg-alt) 82%,#000),color-mix(in srgb,var(--surface) 90%,#000))}
+html[data-theme^="dark"] .fin-box h2,html[data-theme^="dark"] .fin-box p{color:var(--ink)}
+html[data-theme^="dark"] .fin-disc{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);color:var(--ink)}
+html[data-theme^="dark"] .fcta-badge{background:color-mix(in srgb,var(--accent) 24%,transparent);color:var(--ink);border-color:rgba(255,255,255,.14)}
+html[data-theme^="dark"] .mb{background:var(--gold);color:#141208}
+html[data-theme^="dark"] .qov{background:rgba(5,12,8,.5)}
+html[data-theme^="dark"] .ai,html[data-theme^="dark"] .hp-n,html[data-theme^="dark"] .rn,html[data-theme^="dark"] .mn,html[data-theme^="dark"] .hero-sub b,html[data-theme^="dark"] .eb,html[data-theme^="dark"] .qb::before,html[data-theme^="dark"] .ey[style*="gold"]{text-shadow:0 1px 1px rgba(0,0,0,.5);-webkit-text-stroke:0.5px rgba(46,32,10,.62)}
+html[data-theme^="dark"] h1,html[data-theme^="dark"] h2{text-shadow:0 1px 2px rgba(0,0,0,.55),0 3px 12px rgba(0,0,0,.35)}
+</style>
 </head>
 <body>
 
@@ -443,7 +473,7 @@ footer{padding:24px 0;background:var(--darker);text-align:center;font-size:13px;
       <div class="qcl">
         <div class="qc"><div class="qci"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></div>Орієнтовну вартість отримуєте одразу</div>
         <div class="qc"><div class="qci"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></div>Підкажу, де зекономити до 50% бюджету</div>
-        <div class="qc"><div class="qci"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></div>Без виїзду — онлайн</div>
+        <div class="qc"><div class="qci"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></div>Можливо без виїзду — онлайн</div>
       </div>
     </div>
   </div>
@@ -473,6 +503,7 @@ footer{padding:24px 0;background:var(--darker);text-align:center;font-size:13px;
       <div class="tc rv d2" onmousemove="tlt(event,this)" onmouseleave="utlt(this)"><div class="ts">★★★★★</div><div class="tt">«Замовляли проєкт свого будинку в ПГС Проект — усе було зроблено вчасно, прораховано вірно, відповідальне ставлення, враховано багато деталей. Вдячні за прекрасний проєкт!»</div><div class="tw2"><div class="ta">ТЯ</div><div><div class="tn">Татьяна Якимчук</div><div class="tsub">Замовник проєкту · Google · липень 2026</div></div></div></div>
       <div class="tc rv d3" onmousemove="tlt(event,this)" onmouseleave="utlt(this)"><div class="ts">★★★★★</div><div class="tt">«Працювати з ПГС-Проект було комфортно та професійно. Спеціалісти занурюються в проєкт і допомагають знайти оптимальний варіант. Уся документація підготовлена якісно та вчасно. Рекомендую як надійного партнера.»</div><div class="tw2"><div class="ta">DP</div><div><div class="tn">Dave Puida</div><div class="tsub">Замовник проєкту · Google · травень 2026</div></div></div></div>
     </div>
+    <div class="g-rev-wrap rv"><a class="g-rev" href="https://www.google.com/maps/place/%D0%9F%D0%93%D0%A1+%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82/@48.5099519,35.0925636,17z/data=!4m8!3m7!1s0x40d9584301837c4b:0x195b85e33e03acd5!8m2!3d48.5099484!4d35.0951385!9m1!1b1!16s%2Fg%2F1q62hzh1_" target="_blank" rel="noopener"><span class="gstar">★★★★★</span>Відгуки на Google Maps<span class="garr">→</span></a></div>
   </div>
 </section>
 
@@ -531,9 +562,9 @@ footer{padding:24px 0;background:var(--darker);text-align:center;font-size:13px;
     <div class="cg">
       <div class="cl rv d3">
           <a class="clk" href="https://t.me/+380986491091" target="_blank" rel="noopener"><div><div class="cll">Telegram</div><div class="clv">Написати в Telegram</div></div><span style="color:rgba(255,255,255,.3)">→</span></a>
-          <a class="clk" href="viber://chat?number=%2B380986491091"><div><div class="cll">Viber</div><div class="clv">+380 98 649 1091</div></div><span style="color:rgba(255,255,255,.3)">→</span></a>
-          <a class="clk" href="https://wa.me/380986491091" target="_blank" rel="noopener"><div><div class="cll">WhatsApp</div><div class="clv">+380 98 649 1091</div></div><span style="color:rgba(255,255,255,.3)">→</span></a>
-          <a class="clk" href="tel:+380986491091"><div><div class="cll">Телефон</div><div class="clv">+380 98 649 1091</div></div><span style="color:rgba(255,255,255,.3)">→</span></a>
+          <a class="clk" href="viber://chat?number=%2B380986491091"><div><div class="cll">Viber</div><div class="clv">+38 098 64 91 091</div></div><span style="color:rgba(255,255,255,.3)">→</span></a>
+          <a class="clk" href="https://wa.me/380986491091" target="_blank" rel="noopener"><div><div class="cll">WhatsApp</div><div class="clv">+38 098 64 91 091</div></div><span style="color:rgba(255,255,255,.3)">→</span></a>
+          <a class="clk" href="tel:+380986491091"><div><div class="cll">Телефон</div><div class="clv">+38 098 64 91 091</div></div><span style="color:rgba(255,255,255,.3)">→</span></a>
           <a class="clk" href="https://instagram.com/igor_zanuzdanov" target="_blank" rel="noopener"><div><div class="cll">Instagram</div><div class="clv">@igor_zanuzdanov</div></div><span style="color:rgba(255,255,255,.3)">→</span></a>
           <a class="clk" href="mailto:igor.zan@ukr.net"><div><div class="cll">Пошта (email)</div><div class="clv">igor.zan@ukr.net</div></div><span style="color:rgba(255,255,255,.3)">→</span></a>
           <div class="clk" onclick="addFav()"><div><div class="cll">Закладки</div><div class="clv">Додати до обраного</div></div><span style="color:rgba(255,255,255,.3)">☆</span></div>
